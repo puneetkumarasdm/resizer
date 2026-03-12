@@ -1,0 +1,7 @@
+{
+  "name": "zip-file-tool",
+  "version": "1.0.0",
+  "description": "zip converter",
+  "main": "server.js",
+  "dependencies": {}
+}
